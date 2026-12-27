@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Fabbrica Belmora</title>
-<meta name="claude:search" content="Gioco horror 3D in prima persona, frenetico, nel browser, per PC e telefono. Lavori di notte in una fabbrica di bambole: monti i pezzi, controlli i difetti, spedisci o bruci, mentre le bambole ribelli si muovono quando non le guardi. Tre notti, sei pagine da trovare, tre finali.">
+<meta name="claude:search" content="Gioco horror 3D in prima persona, frenetico, nel browser, per PC e telefono. Lavori di notte in una fabbrica di bambole: monti i pezzi, controlli i difetti, spedisci o bruci, mentre le bambole ribelli si muovono quando non le guardi. Regole nuove ogni notte, ordini speciali e una modalità Rivolta più d'azione. Tre notti, sei pagine da trovare, tre finali.">
 <meta name="description" content="Gioco horror 3D: tre notti di prova in una fabbrica di bambole.">
 <meta name="theme-color" content="#0c1817">
 <link rel="manifest" href="manifest.webmanifest">
@@ -55,14 +55,16 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--rosa);outline-o
 ul{padding-left:20px;margin:10px 0}li{margin:5px 0}
 label{display:flex;gap:12px;align-items:center;min-height:44px}input[type=range]{flex:1;accent-color:var(--rosa)}input[type=checkbox]{width:24px;height:24px;accent-color:var(--rosa)}
 #insp{position:fixed;inset:0;pointer-events:none}
-#sheet{position:absolute;left:16px;top:84px;width:200px;background:#e9dcc3;color:#2b211b;padding:12px 14px;font-size:16px}
-#sheet b{display:block;font-family:Limelight,serif;font-weight:400;font-size:19px}
+#sheet{position:absolute;left:16px;top:76px;width:228px;background:#e9dcc3;color:#2b211b;padding:12px 14px;font-size:16px}
+#sheet .rg{border-top:1px solid #2b211b66;margin-top:7px;padding-top:6px;font-size:15px;line-height:1.25;color:#8a1f2c}#sheet b{display:block;font-family:Limelight,serif;font-weight:400;font-size:19px}
 #work{position:absolute;right:16px;top:96px;width:216px;background:#0c1817dd;padding:12px 14px;pointer-events:auto;font-size:16px}#work p{margin:0 0 8px}#work button{min-height:44px;width:100%}#sw{display:flex;gap:8px}#sw button{flex:1;padding:0;border:2px solid #f3e6da66}#wb{position:relative;height:16px;background:#26403c;margin:0 0 8px}#wb i{position:absolute;top:0;bottom:0;background:var(--verde)}#wb b{position:absolute;top:-3px;bottom:-3px;width:4px;background:var(--porc)}button:disabled{opacity:.45;cursor:default}button.on{background:var(--rosa);color:var(--porc)}.up{display:flex;justify-content:space-between;gap:12px;width:100%;margin-top:8px;text-align:left}#inb{position:absolute;left:0;right:0;bottom:18px;display:flex;gap:10px;justify-content:center}#inb button{pointer-events:auto}
 #touch{position:fixed;inset:0;pointer-events:none}
 #stick{position:absolute;left:26px;bottom:30px;width:124px;height:124px;border-radius:50%;border:2px solid #f3e6da55;background:#0003}#knob{position:absolute;left:37px;top:37px;width:50px;height:50px;border-radius:50%;background:#f3e6da88}
 #touch button{position:absolute;pointer-events:auto;border-radius:50%;padding:0;font-size:15px;background:#26403ccc;color:var(--porc)}
 #tU{right:24px;bottom:44px;width:86px;height:86px;background:#d8606bcc!important}#tF{right:122px;bottom:30px;width:62px;height:62px}#tR{right:30px;bottom:142px;width:62px;height:62px}#tH{right:122px;bottom:108px;width:62px;height:62px}#tR.on{background:var(--porc)!important;color:var(--notte)!important}
-@media(max-width:600px){#work{left:16px;right:16px;top:142px;width:auto;padding:8px 12px}#work p{margin-bottom:5px}#obj{top:64px;max-width:92vw}#stat{left:16px;right:auto;text-align:left;padding:0}.bar{justify-content:flex-start}#obj{top:84px!important}#sheet{top:auto;bottom:80px;left:50%;transform:translateX(-50%);width:210px;font-size:15px;line-height:1.3;padding:8px 14px}#msg{bottom:30%}#insp:not([hidden])~#touch{display:none}}
+@media(max-width:600px){#work{left:16px;right:16px;top:142px;width:auto;padding:8px 12px}#work p{margin-bottom:5px}#obj{top:64px;max-width:92vw}#stat{left:16px;right:auto;text-align:left;padding:0}.bar{justify-content:flex-start}#obj{top:84px!important}#sheet{top:auto;bottom:80px;left:50%;transform:translateX(-50%);width:92vw;font-size:14px;line-height:1.3;padding:8px 12px;columns:2;column-gap:14px}#sheet .rg{border:0;margin:0;padding:0;font-size:13px;break-inside:avoid}#msg{bottom:30%}#insp:not([hidden])~#touch{display:none}}
+@media(max-height:640px){#title h1{font-size:44px}#title p{margin:8px 0}}
+@media(max-height:480px) and (min-width:601px){#sheet{top:58px;width:330px;columns:2;column-gap:14px;font-size:13px;line-height:1.3;padding:8px 12px}#sheet .rg{border:0;margin:0;padding:0;font-size:13px;break-inside:avoid}#work{top:76px}}
 </style>
 </head>
 <body>
@@ -84,7 +86,7 @@ label{display:flex;gap:12px;align-items:center;min-height:44px}input[type=range]
  <p>Tre notti di prova. Monta le bambole, trova quelle difettose, bruciale. Qualcuna proverà a ribellarsi.</p>
  <div class="row"><button id="bNew">Inizia il turno</button><button id="bCont" class="sec" hidden>Continua</button><button id="bInst" class="sec" hidden>Installa l'app</button></div>
  <p id="iosH" hidden style="font-size:15px">Per installarla su iPhone o iPad: apri in Safari, tocca Condividi e poi «Aggiungi alla schermata Home».</p>
- <p style="margin:18px 0 0">Difficoltà</p><div class="row" id="df" style="margin-top:6px"><button class="sec">Tranquilla</button><button class="sec">Normale</button><button class="sec">Incubo</button></div>
+ <p style="margin:18px 0 0">Modalità</p><div class="row" id="md" style="margin-top:6px"><button class="sec">Turno</button><button class="sec">Rivolta</button></div><p id="mdT" style="margin:6px 0 0;font-size:15px;min-height:3em"></p><p style="margin:6px 0 0">Difficoltà</p><div class="row" id="df" style="margin-top:6px"><button class="sec">Tranquilla</button><button class="sec">Normale</button><button class="sec">Incubo</button></div>
  <p id="load" role="status" style="font-size:15px">Meglio con le cuffie. Contiene spaventi improvvisi, attenuabili dalla pausa.</p>
 </div></div>
 <div id="card" class="scr" hidden><div><h2 id="cH"></h2><div id="cB"></div><div class="row"><button id="cGo"></button></div></div></div>
@@ -95,7 +97,7 @@ label{display:flex;gap:12px;align-items:center;min-height:44px}input[type=range]
  <label for="oL">Luminosità <input type="range" id="oL" min="0.7" max="2.2" step="0.1" value="1.2"></label>
  <label for="oJ"><input type="checkbox" id="oJ"> Spaventi attenuati</label>
  <p>PC: WASD per muoverti, mouse per guardare, Maiusc corri, E usa, F torcia, clic o Q colpisci, P pausa.<br>Telefono: levetta a sinistra, trascina a destra per guardare.</p>
- <div class="row"><button id="pR">Riprendi</button><button id="pQ" class="sec">Esci al titolo</button></div></div></div>
+ <div id="pRg"></div><div class="row"><button id="pR">Riprendi</button><button id="pQ" class="sec">Esci al titolo</button></div></div></div>
 <script src="three.min.js"></script>
 <script>
 {
@@ -105,7 +107,7 @@ if(!T){$('load').textContent='Non riesco a caricare la libreria 3D. Controlla la
 const mobile=matchMedia('(pointer:coarse)').matches;
 
 /* ---------- salvataggio ---------- */
-let sav={night:1,notes:[],s:1,v:.8,l:1.2,j:false,d:1,lire:0,up:[]};
+let sav={night:1,notes:[],s:1,v:.8,l:1.2,j:false,d:1,m:0,lire:0,up:[]};
 try{Object.assign(sav,JSON.parse(localStorage.getItem('belmora')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('belmora',JSON.stringify(sav))}catch(e){}};
 
@@ -346,10 +348,26 @@ const NI=[0,
  ['Prima notte','<p>Obiettivo: quattro bambole. Il banco illuminato è un posto sicuro finché c\'è luce: lì puoi lavorare con calma.</p><ul><li>Alla bambola sul banco manca un pezzo: vai a prenderlo.</li><li>Montato il pezzo, scegli il fiocco e carica la molla: più sei preciso, più lire guadagni.</li><li>Poi controllala. Se corrisponde alla scheda e sta immobile, va in <b>Spedizione</b>.</li><li>Se è diversa dalla scheda, o se <b>fa qualcosa</b>, va nel <b>forno</b>.</li><li>Le ribelli: la <b>Fissa</b> (verde) si blocca se la guardi, la <b>Strisciante</b> (rossa) scappa dalla torcia, la <b>Ladra</b> (gialla) ti ruba i pezzi.</li><li>Tieni premuto E (o Usa) per bloccarne una e sfilarle la chiave. Se prima la stendi con la chiave inglese è più facile.</li><li>Puoi chiudere le porte. Se sbagli troppo la barra rivolta si riempie, e si ribellano tutte.</li></ul>'],
  ['Seconda notte','<p>Cinque bambole. La corrente è instabile: il quadro luci è in Sala mostre.</p><ul><li>Quando va via la luce, la statua sul piedistallo non è più una statua. <b>Lei si muove anche se la guardi.</b></li><li>Gli armadietti rossi ti nascondono, se non ti ha visto entrare.</li><li>Se corri ti sente. Le porte la rallentano poco.</li><li>Se il forno va in pressione, gira la valvola prima che salti tutto.</li></ul>'],
  ['Ultima notte','<p>Cinque bambole, poi arriva quella speciale.</p><ul><li>Le ribelli sono di più e la Capofila è più veloce.</li><li>Alcuni difetti si vedono solo aspettando qualche secondo, o girando la bambola di spalle.</li></ul>']];
-function intro(n){N=n;sav.night=n;save();const x=NI[n];card(x[0],x[1],'Timbra il cartellino',()=>startNight(n))}
-const DF=[{sp:.72,nv:7,cap:0,gr:14,al:28},{sp:.86,nv:5,cap:1,gr:10,al:20},{sp:1.05,nv:3,cap:3,gr:5,al:10}],dif=()=>DF[sav.d]||DF[1],maxN=()=>dif().nv+(sav.up.includes('nervi')?1:0),wrM=()=>sav.up.includes('chiave')?12:6;
-const UPS=[['nervi','Camomilla: un nervo in più',350],['pila','Pila nuova: torcia che dura il doppio',250],['scarpe','Scarpe comode: più veloce',350],['chiave','Chiave robusta: 12 colpi',300]];
+const NW=[0,['Prima notte','<p>Finisci il turno senza sbagliare: cinque bambole.</p><ul><li>Prendi il pezzo mancante, montalo, metti il fiocco e carica la molla.</li><li>Controllala bene. Uguale alla scheda e immobile: <b>Spedizione</b>. Diversa, o <b>fa qualcosa</b>: <b>forno</b>.</li><li>Le bambole stanno buone finché lavori bene. Ogni errore ne sveglia una, troppi errori le svegliano tutte.</li><li>Se ti segue, tieni premuto E (o Usa) per sfilarle la chiave.</li></ul>'],
+ ['Seconda notte','<p>Sei bambole. I difetti sono meno evidenti e la direzione ha una regola nuova.</p><p>Se salta la luce, il quadro è in Sala mostre. E la statua non sarà più sul piedistallo: non farti trovare.</p>'],
+ ['Ultima notte','<p>Sei bambole, poi una che conosci bene.</p><p>Se due regole si contraddicono, vince il forno.</p>']];
+function intro(n){N=n;sav.night=n;save();rollRules(n);const x=wk()?[NW[n][0],NW[n][1]+(rules.length?'<p>Regole di stanotte (le ritrovi al banco e in pausa):</p><ul>'+rules.map(q=>'<li>'+q.t+'</li>').join('')+'</ul>':'')+'<p>'+['Nessun limite di tempo.','Hai circa due minuti per bambola: oltre, la paga si dimezza.','I difetti sono minimi e hai poco più di un minuto per bambola.'][sav.d]+'</p>']:NI[n];card(x[0],x[1]+(inc()?'<p><b>Incubo:</b> il banco non è sicuro, i nervi si recuperano a fatica, la chiave inglese dura meno e le ribelli ti cacciano in gruppo.</p>':''),'Timbra il cartellino',()=>startNight(n))}
+const DF=[{sp:.72,nv:7,cap:0,gr:14,al:28},{sp:.86,nv:5,cap:1,gr:10,al:20},{sp:1.16,nv:3,cap:4,gr:5.5,al:7}],wk=()=>sav.m!=1,inc=()=>sav.d==2&&!wk(),dif=()=>wk()?{...DF[Math.min(sav.d,1)],nv:DF[sav.d].nv}:DF[sav.d]||DF[1],maxN=()=>dif().nv+(sav.up.includes('nervi')?1:0),wrM=()=>(sav.up.includes('chiave')?12:6)-(inc()?2:0);
+const UPS=[['nervi','Camomilla: un nervo in più',600],['pila','Pila nuova: torcia che dura il doppio',450],['scarpe','Scarpe comode: più veloce',600],['chiave','Chiave robusta: il doppio dei colpi',500],['lente','Lente da orologiaio: vedi le bambole più da vicino',500]];
 const FIO={rosso:'#b8323f',giallo:'#e2b63c',azzurro:'#5fa8d8'};
+const RG=[
+ {t:'Occhi verdi: nel forno, anche se perfette.',f:j=>j.o.eye=='verdi'},
+ {t:'Vestito rosa: nel forno, anche se perfette.',f:j=>j.o.dress=='rosa'},
+ {t:'Fiocco giallo: nel forno, anche se perfette.',f:j=>j.hf&&j.fio=='giallo'},
+ {t:'Capelli biondi: nel forno, anche se perfette.',f:j=>j.o.hair=='biondi'},
+ {t:'Scheda che finisce per 3 o per 7: nel forno, anche se perfetta.',f:j=>/[37]$/.test(j.no)}];
+const CORVI={t:'Il dottor Corvi vuole il contrario: a lui le difettose, le sue perfette nel forno.'};
+const CL=['Signora Aldini','Collegio Santa Lucia','Famiglia Neri','Emporio Bassi'];
+const SP={urgente:'Urgente: metà tempo, paga doppia',buio:'Teme la luce: torcia spenta mentre la porti',fragile:'Fragile: non correre mentre la porti'};
+let rules=[],err=0,wK=[];
+const rollRules=n=>{const a=RG.slice().sort(()=>Math.random()-.5).slice(0,n-1);if(n==3)a.push(CORVI);rules=wk()?a:[]};
+const byRule=j=>rules.find(q=>q.f&&q.f(j)),dest=j=>byRule(j)?'forno':(j.cl=='Dottor Corvi'&&rules.includes(CORVI)?!j.an:!!j.an)?'forno':'sped';
+const rulesH=()=>rules.length?'<b>Regole di stanotte</b>'+rules.map(q=>q.t).join('<br>'):'';
 let kN=0;const KIND={fissa:['#2f5a38','#e8f0c8'],striscia:['#8a1a26','#ff5a4a'],ladra:['#b98f2a','#7fd0ff'],corre:['#cd7389','#ffffff']};
 function rebel(sp,k){k=k||['striscia','fissa','ladra','striscia','fissa'][kN++%5];const c=KIND[k],d=doll({dress:c[0],hair:pick(Object.values(HAIR)),cr:1,glow:c[1]});d.g.rotation.order='YXZ';if(mobile)d.g.traverse(o=>o.castShadow=false);sc.add(d.g);const e={d,k,x:sp[0],z:sp[1],ry:0,st:'rest',t:R(3,7),ph:R(0,6),y:0,F:new Int32Array(GW*GH),rt:0,b:0};rebels.push(e);place(e);return e}
 /* salta giù da uno scaffale */
@@ -362,44 +380,47 @@ function anim(e,dt,v){e.ph+=dt*v*4.2;const q=Math.floor(e.ph*1.6)/1.6,w=Math.sin
 function knock(e,p=5){const dx=e.x-pl.x,dz=e.z-pl.z,l=Math.hypot(dx,dz)||1;Object.assign(e,{st:'fly',t:2,vx:dx/l*p,vz:dz/l*p,vy:3.2,y:.3});parti.emit(e.x,.9,e.z,16,2.4,'#f1dcc8',6,.8);if(e.loot)regain(e);reb=Math.max(0,reb-.06)}
 function regain(e){if(phase=='need'&&e.loot==job.part&&!hand){hand=e.loot;setHand();say('Ripreso!',2)}e.loot=null}
 const farSpot=()=>{let b=null,m=-1;for(const s of SPAWN){const d=Math.hypot(s[0]-pl.x,s[1]-pl.z)+R(0,6);if(d>m&&!rebels.some(e=>Math.hypot(e.x-s[0],e.z-s[1])<1)){m=d;b=s}}return b||SPAWN[0]};
-function startNight(n){N=n;done=0;idx=0;quota=[0,4,5,5][n];nerv=maxN();bat=1;torchOn=false;dark=false;darkT=n==1?130:R(80,110);fin=false;phase='';hand=null;insp=null;setHand();if(bd){sc.remove(bd.g);bd=null}
- for(const e of rebels)sc.remove(e.d.g);rebels=[];Object.assign(pl,{x:.6,z:1.5,yaw:pi,pitch:-.1,hid:null,inv:0,st:1});$('slits').hidden=true;bossHome();for(let i=0;i<n-1;i++)rebel(farSpot(),['fissa','striscia'][i]);grace=[0,30,25,18][n];
- reb=[0,0,.1,.15][n];riot=0;evT=14;leak=0;wr=wrM();esc=null;q0=[];rq=[];belt=1;shake=0;for(const r of ROOMS)r.broken=false;for(const d of DO)setDoor(d,true);for(const s of SH)s.gone=false;for(const o of props)sc.remove(o.g);props.length=0;
+function startNight(n){N=n;done=0;idx=0;quota=(wk()?[0,5,6,6]:[0,4,5,5])[n];err=0;if(wk()&&rules.length!=[0,0,1,3][n])rollRules(n);{const a=[1,2,3,4].sort(()=>Math.random()-.5);wK=[];wK[n==1?2:a[0]]='fuga';if(n>1)wK[a[1]]='finta'}nerv=maxN();bat=1;torchOn=false;dark=false;darkT=n==1?130:R(80,110);fin=false;phase='';hand=null;insp=null;setHand();if(bd){sc.remove(bd.g);bd=null}
+ for(const e of rebels)sc.remove(e.d.g);rebels=[];Object.assign(pl,{x:.6,z:1.5,yaw:pi,pitch:-.1,hid:null,inv:0,st:1});$('slits').hidden=true;bossHome();for(let i=0;i<(wk()?0:n-1+(inc()?1:0));i++)rebel(farSpot(),['fissa','striscia','ladra'][i]);grace=inc()?18:[0,30,25,18][n];if(inc())darkT*=.6;if(wk())darkT=n==1?1e9:R(110,170);
+ reb=wk()?0:[0,0,.1,.15][n];riot=0;evT=14;leak=0;wr=wrM();esc=null;q0=[];rq=[];belt=1;shake=0;for(const r of ROOMS)r.broken=false;for(const d of DO)setDoor(d,true);for(const s of SH)s.gone=false;for(const o of props)sc.remove(o.g);props.length=0;
  while(props.length<28){const x=R(-18,18),z=R(-16,6);if(!blk[cell(x,z)]&&Math.hypot(x-pl.x,z-pl.z)>2)prop(props.length%3,x,z)}shelfHeads(pl.x,0,pl.z,.4);
  scare=0;msgT=0;sm.visible=false;mode='play';show();lock();time=0;nextDoll(2)}
 function bossHome(){Object.assign(bs,{x:0,z:-13.4,on:false,chase:0});bs.ry=Math.atan2(pl.x,pl.z+13.4);boss.g.position.set(0,.44,-13.4);boss.g.rotation.y=bs.ry;boss.g.visible=true;boss.arms.forEach((a,i)=>a.rotation.set(-.35,0,(i?1:-1)*.12));boss.legs.forEach(l=>l.rotation.x=0);boss.head.rotation.set(.18,0,.12)}
+const ANW=[['capelli','vestito','occhi','sguardo','battito'],['capelli','vestito','occhi','sguardo','battito','respiro','sorriso','spaiati'],['occhi','capelli','spaiati','sguardo','respiro','testa','lacrime','sorriso','carillon']];
 const ANO=[['capelli','vestito','occhi','sguardo','battito'],['capelli','vestito','occhi','sguardo','respiro','sorriso','battito'],['occhi','testa','lacrime','respiro','sorriso','sguardo','battito']];
 let lastPart='',plan=[],kinds=[];
 function nextDoll(wait){if(!plan.length)plan=[0,1,1,0,1].sort(()=>Math.random()-.5);const o={hair:pick(Object.keys(HAIR)),dress:pick(Object.keys(DRESS)),eye:pick(Object.keys(EYE))},sh={...o};let an=null,part=null;
- if(!fin){if(plan.pop())an=pick(ANO[N-1]);const alt=(M,k)=>pick(Object.keys(M).filter(x=>x!=k));if(an=='capelli')o.hair=alt(HAIR,o.hair);if(an=='vestito')o.dress=alt(DRESS,o.dress);if(an=='occhi')o.eye=alt(EYE,o.eye);do part=pick(Object.keys(PARTS));while(part==lastPart);lastPart=part}
- let kd='';if(!fin){kd=N==1?['','','fuga','finta'][idx]||'':(kinds.length?kinds:kinds=['','fuga','','','finta',''].sort(()=>Math.random()-.5)).pop();if(kd){Object.assign(o,sh);an=kd}if(kd=='fuga')part=null}
- job={o,sh,an,kd,fio:pick(Object.keys(FIO)),zo:R(.5,.8),wind:0,bonus:0,tF:!!fin||!idx,tC:!!fin,eF:0,eC:0,ft:R(5,9),part,t:0,no:String(400+Math.random()*580|0).padStart(4,'0')};phase='wait';job.w=wait}
+ if(!fin){if(plan.pop())an=pick(wk()?ANW[sav.d>1?2:N-1]:ANO[N-1]);const alt=(M,k)=>pick(Object.keys(M).filter(x=>x!=k));if(an=='capelli')o.hair=alt(HAIR,o.hair);if(an=='vestito')o.dress=alt(DRESS,o.dress);if(an=='occhi')o.eye=alt(EYE,o.eye);do part=pick(Object.keys(PARTS));while(part==lastPart);lastPart=part}
+ let kd='';if(!fin){kd=wk()?wK[idx]||'':N==1?['','','fuga','finta'][idx]||'':(kinds.length?kinds:kinds=['','fuga','','','finta',''].sort(()=>Math.random()-.5)).pop();if(kd){Object.assign(o,sh);an=kd}if(kd=='fuga')part=null}
+ const sp=wk()&&!fin&&!kd&&idx&&Math.random()<.5?pick(Object.keys(SP)):'';
+ job={o,sh,an,kd,sp,hf:!!idx,cl:wk()&&!kd&&rules.includes(CORVI)&&Math.random()<.4?'Dottor Corvi':pick(CL),tm:wk()&&!fin&&sav.d?(sav.d>1?75:120)*(sp=='urgente'?.55:1):1e9,late:0,bro:0,fio:pick(Object.keys(FIO)),zo:R(.5,.8),wind:0,bonus:0,tF:!!fin||!idx,tC:!!fin,eF:0,eC:0,ft:R(5,9),part,t:0,no:String(400+Math.random()*580|0).padStart(4,'0')};phase='wait';job.w=wait}
 function makeBench(){const d=doll({...job.o,nob:!fin});d.g.scale.setScalar(.62);d.g.position.set(-8.4,.86,BZ);d.g.rotation.y=pi;sc.add(d.g);if(job.an=='sorriso'){d.tee=mesh(teethG,M.vc,d.head);d.tee.visible=false}if(job.an=='lacrime'){d.tear=mesh(tearG,M.black,d.head);d.tear.scale.y=.01}
+ if(job.an=='spaiati')d.eyes[1].children[1].material=matC(EYE[pick(Object.keys(EYE).filter(k=>k!=job.o.eye))]);
  if(job.part=='occhi')d.eyes.forEach(e=>e.visible=false);if(job.part=='braccio')d.arms[0].visible=false;if(job.part=='chiave')d.key.visible=false;if(job.part=='parrucca')d.hair.visible=false;bd=d}
 /* oggetto in mano */
 const hg=new T.Group();hg.position.set(.34,-.42,-.75);cam.add(hg);
 function setHand(){while(hg.children.length)hg.remove(hg.children[0]);if(!hand)return;let o;if(hand=='bambola'){o=bd.g;sc.remove(o);o.position.set(0,-.28,0);o.scale.setScalar(.52);o.rotation.set(0,-.5+pi,.15);hg.add(o);return}
  o=new T.Group();if(hand=='occhi')[-1,1].forEach(s=>{const e=new T.Group();mesh(G.white,eyeW,e);mesh(G.iris,matC(EYE[job.o.eye]),e);mesh(G.pup,pupM,e);e.position.x=s*.05;e.rotation.y=s*.3;o.add(e)});if(hand=='braccio'){mesh(G.arm,M.vc,o);o.rotation.z=2.4}if(hand=='chiave'){mesh(G.key,M.brass,o);o.rotation.set(.3,.5,0)}if(hand=='parrucca'){mesh(G.hair,matC(HAIR[job.o.hair]),o);o.position.y=-.15}o.scale.setScalar(1.2);hg.add(o)}
-function openInsp(){insp={r:0,t:0,rx:0};unlock();$('sheet').innerHTML=fin?'<b>Scheda 0417</b>Capelli: i tuoi<br>Occhi: i tuoi<br>Stato: in attesa di firma':`<b>Scheda ${job.no}</b>Capelli: ${job.sh.hair}<br>Vestito: ${job.sh.dress}<br>Occhi: ${job.sh.eye}${idx?'<br>Fiocco: '+job.fio:''}<br>Movimento: nessuno`;workUI();show();if(!tut.i){tut.i=1;say('Al banco non ti attaccano. Trascina per girarla.',5)}}
+function openInsp(){insp={r:0,t:0,rx:0};unlock();$('sheet').innerHTML=fin?'<b>Scheda 0417</b>Capelli: i tuoi<br>Occhi: i tuoi<br>Stato: in attesa di firma':`<b>Scheda ${job.no}</b>Capelli: ${job.sh.hair}<br>Vestito: ${job.sh.dress}<br>Occhi: ${job.sh.eye}${idx?'<br>Fiocco: '+job.fio:''}<br>Movimento: nessuno`+(wk()?`<br>Cliente: ${job.cl}`+(job.sp?`<br><strong>${SP[job.sp]}</strong>`:'')+(rules.length?`<div class="rg">${rulesH()}</div>`:''):'');workUI();show();if(!tut.i){tut.i=1;say(inc()?'Trascina per girarla. A Incubo il banco non è sicuro: ascolta i passi.':'Al banco non ti attaccano. Trascina per girarla.',5)}}
 function closeInsp(){const q=insp;insp=null;if(q&&q.sh&&bd&&hand!='bambola')return pounce(false);if(bd&&hand!='bambola')bd.g.rotation.set(0,pi,0);show();lock()}
 let winding=false;
 function workUI(){$('wF').hidden=job.tF;$('wC').hidden=!job.tF||job.tC;$('work').hidden=job.tF&&job.tC;$('iT').disabled=!(job.tF&&job.tC);const i=$('wb').children[0];i.style.left=job.zo*100+'%';i.style.width='16%'}
 function bow(k){if(!bd||job.tF)return;bd.bow.material=matC(FIO[k]);S.click();if(k==job.fio){job.tF=true;if(!job.eF)job.bonus+=50;S.ok();say(job.eF?'Fiocco giusto.':'Fiocco giusto al primo colpo: +50 lire.',2)}else{job.eF++;S.bad();say('Colore sbagliato, guarda la scheda.',2)}workUI()}
 function windEnd(){if(!winding)return;winding=false;if(!insp||job.tC)return;const w=job.wind;if(w>=job.zo&&w<=job.zo+.16){job.tC=true;if(!job.eC)job.bonus+=50;S.ok();say(job.eC?'Molla a posto. Ora controllala bene.':'Carica perfetta: +50 lire. Ora controllala bene.',3)}else{job.eC++;S.bad();say(w<job.zo?'Troppo poco, riprova.':'Troppo! La molla scatta.',2)}job.wind=0;workUI()}
 function pounce(h){const d=bd;bd=null;insp=null;sc.remove(d.g);const e=rebel([BX,BZ-1.2],'striscia');if(h)hit(false);else{say('Ti ha mancato!',3);pl.x=cl(pl.x,-1.5,3);pl.z=2.4;knock(e,3);e.vz=-Math.abs(e.vz)*.2;shake=.4;show();lock()}reb=Math.min(1,reb+.1);nextDoll(3)}
-function takeDoll(){hand='bambola';phase='carry';closeInsp();setHand();say(fin?'Pesa quanto un documento.':'Spedizione se è a posto, forno se è difettosa.',4)}
-const WHY={capelli:'capelli sbagliati',vestito:'vestito sbagliato',occhi:'occhi del colore sbagliato',sguardo:'ti seguiva con gli occhi',battito:'sbatteva le palpebre',respiro:'respirava',testa:'girava la testa',lacrime:'piangeva nero',fuga:'era scappata dal nastro',finta:'si fingeva normale',sorriso:'sorrideva quando non la guardavi'};
-function deposit(w){hand=null;setHand();bd=null;if(fin)return ending(w);const good=w=='forno'?!!job.an:!job.an;w=='forno'?S.burn():S.click();idx++;
- if(good){done++;const pay=100+job.bonus;sav.lire+=pay;save();nerv=Math.min(maxN(),nerv+1);S.ok();setTimeout(()=>{if(mode=='play'&&!fin)say(`Paga: ${pay} lire. Totale ${sav.lire}.`,3)},3200);say(job.an?`Difetto trovato: ${WHY[job.an]}.`:'Bambola perfetta. Approvata.',4)}else{S.bad();if(rebels.length<N+2)leapShelf();say(job.an?`Era difettosa: ${WHY[job.an]}. Ora gira per la fabbrica.`:'Era perfetta. Le altre l\'hanno sentita bruciare. Una si è alzata.',6)}
- wr=wrM();reb=Math.min(1,reb+(good?.03:.22));if(rebels.length<N+(sav.d>1?2:0))rq.push(4);if(done==quota-1&&N>1&&good)reb=1;
+function takeDoll(){hand='bambola';phase='carry';closeInsp();setHand();say(fin?'Pesa quanto un documento.':job.sp=='buio'||job.sp=='fragile'?SP[job.sp]+'.':wk()&&rules.length?'Ricorda le regole di stanotte.':'Spedizione se è a posto, forno se è difettosa.',4);if(job.sp=='buio')torchOn=false}
+const WHY={capelli:'capelli sbagliati',vestito:'vestito sbagliato',occhi:'occhi del colore sbagliato',sguardo:'ti seguiva con gli occhi',battito:'sbatteva le palpebre',respiro:'respirava',testa:'girava la testa',lacrime:'piangeva nero',spaiati:'aveva gli occhi spaiati',carillon:'la chiave girava da sola',fuga:'era scappata dal nastro',finta:'si fingeva normale',sorriso:'sorrideva quando non la guardavi'};
+function deposit(w){hand=null;setHand();bd=null;if(fin)return ending(w);const good=wk()?w==dest(job):w=='forno'?!!job.an:!job.an,ru=wk()&&byRule(job),cv=wk()&&!ru&&job.cl=='Dottor Corvi'&&rules.includes(CORVI);w=='forno'?S.burn():S.click();idx++;
+ if(good){done++;const pay=Math.round((100+job.bonus)*(job.sp=='urgente'&&!job.late?2:1)*(job.late?.5:1)*(job.bro?.5:1));sav.lire+=pay;save();if(!inc()||done%2==0)nerv=Math.min(maxN(),nerv+1);S.ok();setTimeout(()=>{if(mode=='play'&&!fin)say(`Paga: ${pay} lire. Totale ${sav.lire}.`,3)},3200);say(ru?'Regola rispettata. Nel forno.':cv?'Il dottor Corvi sarà contento.':job.an?`Difetto trovato: ${WHY[job.an]}.`:'Bambola perfetta. Approvata.',4)}else{S.bad();if(rebels.filter(e=>e.st!='off').length<(wk()?2:N+2))leapShelf();if(wk()){sav.lire=Math.max(0,sav.lire-50);save();shake=.5;if(w=='forno')EV.lampada()}say(ru?'Errore: '+ru.t+' Una bambola si è svegliata.':cv?'Errore: il dottor Corvi vuole il contrario. Una bambola si è svegliata.':job.an?`Era difettosa: ${WHY[job.an]}. Ora gira per la fabbrica.`:'Era perfetta. Le altre l\'hanno sentita bruciare. Una si è alzata.',6)}
+ wr=wrM();if(!good)err++;reb=wk()?cl(reb+(good?-.08:[.25,.34,.5][sav.d]),0,1):Math.min(1,reb+(good?.03:.22));if(!wk()&&rebels.length<N+(sav.d>1?2:0))rq.push(4);if(!wk()&&done==quota-1&&(N>1||inc())&&good)reb=1;
  if(done>=quota){if(N<3)return endNight();fin=true;dark=true;S.power(false);startBoss();say('La luce non tornerà più. Sul nastro c\'è l\'ultima bambola.',7)}nextDoll(fin?1:3)}
-function endNight(){mode='card';unlock();$('fade').style.opacity=1;setTimeout(()=>{$('fade').style.opacity=0;const c=sav.notes.filter(i=>NOTES[i][0]<=N).length;sav.night=N+1;save();card('Turno finito',`<p>${N==1?'All\'uscita conti le bambole sugli scaffali. Ce n\'è una in più di ieri. Il tuo cappotto, sull\'attaccapanni, ha già un numero cucito: 0417.':'La Capofila è tornata in posa, ma il piedistallo è graffiato. Le unghie guardano verso la porta del reparto.'}</p><p>Pagine trovate finora: ${c} su ${N*2}.</p><p>Spaccio aziendale, hai <b id="lr"></b> lire:</p><div id="sp"></div>`,'Notte seguente',()=>intro(N+1));shop()},900)}
+function endNight(){if(wk()&&!err)sav.lire+=250;mode='card';unlock();$('fade').style.opacity=1;setTimeout(()=>{$('fade').style.opacity=0;const c=sav.notes.filter(i=>NOTES[i][0]<=N).length;sav.night=N+1;save();card('Turno finito',`<p>${N==1?'All\'uscita conti le bambole sugli scaffali. Ce n\'è una in più di ieri. Il tuo cappotto, sull\'attaccapanni, ha già un numero cucito: 0417.':'La Capofila è tornata in posa, ma il piedistallo è graffiato. Le unghie guardano verso la porta del reparto.'}</p>${wk()?`<p>${err?'Errori: '+err+'.':'Turno perfetto: premio di 250 lire.'}</p>`:''}<p>Pagine trovate finora: ${c} su ${N*2}.</p><p>Spaccio aziendale, hai <b id="lr"></b> lire:</p><div id="sp"></div>`,'Notte seguente',()=>intro(N+1));shop()},900)}
 function shop(){$('lr').textContent=sav.lire;$('sp').textContent='';for(const[k,t,c]of UPS){const b=document.createElement('button'),h=sav.up.includes(k);b.className='sec up';b.disabled=h||sav.lire<c;for(const x of[t,h?'preso':c+' lire']){const q=document.createElement('span');q.textContent=x;b.append(q)}b.onclick=()=>{sav.lire-=c;sav.up.push(k);save();S.ok();shop()};$('sp').append(b)}}
 function ending(w){sav.night=1;save();const E={sped:['Assunzione a tempo indeterminato','<p>Il coperchio della Spedizione si chiude. La luce torna, calda, e nessuno ti insegue più.</p><p>Vedi la Sala mostre dall\'alto, da un terzo ripiano. Domani arriva una persona nuova, in prova. Speri che ti guardi. Quando ti guardano, stai buona.</p>'],forno:['Dimissioni','<p>La bambola brucia senza rumore, e con lei il numero 0417. Il cancello si apre da solo.</p><p>Sei fuori. Dietro le finestre, centinaia di occhi di vetro ti guardano andare via. Hai salvato una sola persona, e loro lo sanno.</p>'],trono:['Sciopero','<p>Posi la bambola sul piedistallo. La Capofila arriva di corsa e si ferma: il suo posto è occupato. Una crepa le attraversa il viso.</p><p>Una dopo l\'altra, le bambole scendono dagli scaffali e si sfilano la chiave a vicenda. All\'alba la fabbrica è vuota e il cancello è aperto. Per la prima volta, si sono ribellate insieme.</p>']}[w];if(w=='trono')S.crack();mode='card';$('fade').style.opacity=1;setTimeout(()=>{$('fade').style.opacity=0;card(E[0],E[1]+`<p>Pagine trovate: ${sav.notes.length} su 6. ${w=='trono'?'Hai visto il finale vero.':'Ci sono tre finali in tutto.'}</p>`,'Torna al titolo',toTitle)},1300)}
 function lose(b){mode='card';$('fade').style.opacity=1;setTimeout(()=>{$('fade').style.opacity=0;card(b?'La Capofila ti ha preso':'Non hai retto la notte',`<p>${b?'Ti sistema il colletto, ti raddrizza le spalle, ti mette in fila.':'Sono piccole, ma sono tante. E hanno avuto tutto il tempo.'}</p><p>Il periodo di prova ricomincia da questa notte.</p>`,'Riprova la notte',()=>startNight(N))},1100)}
 function toTitle(){mode='title';riot=leak=0;reb=0;esc=null;wg.visible=false;for(const r of ROOMS)r.broken=false;for(const s of SH)s.gone=false;pl.hid=null;insp=null;hand=null;setHand();$('slits').hidden=true;unlock();for(const e of rebels)sc.remove(e.d.g);rebels=[];if(bd){sc.remove(bd.g);bd=null}dark=false;bossHome();$('bCont').hidden=!(sav.night>1);$('bCont').textContent='Continua: notte '+sav.night;show('title')}
 function startBoss(){Object.assign(bs,{on:true,t:6,x:0,z:-12.2,chase:0,roam:0})}
-function startRiot(){riot=[14,18,28][sav.d];sirT=0;wr=wrM();shake=.6;S.power(false);say('RIVOLTA. Chiudi le porte, colpiscile, resta in piedi.',5);const n=[2,3,6][sav.d];for(let i=0;i<n;i++)rq.push(1+i*3.2);evT=2}
+function startRiot(){riot=[14,18,32][wk()?Math.min(1,sav.d):sav.d];sirT=0;wr=wrM();shake=.6;S.power(false);say((wk()?'Troppi errori. ':'')+'RIVOLTA. Chiudi le porte, colpiscile, resta in piedi.',5);const n=[2,3,6][wk()?Math.min(1,sav.d):sav.d];for(let i=0;i<n;i++)rq.push(1+i*3.2);evT=2}
 function endRiot(){riot=0;reb=.15;let n=0;for(const e of rebels)if(e.temp&&e.st!='off'){fall(e,5);n++}nerv=Math.min(maxN(),nerv+1);S.crack();say('Cadono tutte insieme. Hai resistito: un nervo recuperato.',5)}
 function fall(e,t){e.st='off';e.t=t;e.y=.12;e.d.g.rotation.x=-1.45;e.d.g.rotation.z=0;place(e)}
 /* regia degli imprevisti */
@@ -411,13 +432,17 @@ const EV={
  lampada(){const r=roomAt(pl.x,pl.z);if(dark||r.broken||ROOMS.filter(q=>q.broken).length>1)return EV.lancia();r.broken=true;S.zap(at(r.lx,r.lz));parti.emit(r.lx,3.2,r.lz,60,3,'#ffc060',7,1.4);shake=.3},
  nastro(){beltT=9;belt=pick([-3,5]);S.crash(at(-3,BZ));for(let i=0;i<3;i++){const o=prop(i%2?2:0,R(-7,-2),BZ-.2);o.g.position.y=1.3;o.on=true;o.vz=-R(2.5,5);o.vy=R(1.5,3.5);o.vx=R(-1,2)}while(props.length>40)sc.remove(props.shift().g)},
  corre(){if(rebels.length>8)return;const e=rebel(farSpot(),'corre');const x=pl.x-Math.sin(pl.yaw)*7,z=pl.z-Math.cos(pl.yaw)*7,c=near(cell(cl(x,-18,18),cl(z,-16,6)));e.x=-19+(c%GW+.5)*CS;e.z=-17+((c/GW|0)+.5)*CS;e.st='run';e.t=5;S.giggle(at(e.x,e.z))},
+ guarda(){if(riot||dark||rebels.some(e=>e.st=='guarda'))return EV.passi();const a=pl.yaw+R(-.7,.7),x=pl.x+Math.sin(a)*6,z=pl.z+Math.cos(a)*6,c=near(cell(cl(x,-18,18),cl(z,-16,6))),X=-19+(c%GW+.5)*CS,Z=-17+((c/GW|0)+.5)*CS;if(Math.hypot(X-pl.x,Z-pl.z)<3)return EV.passi();const e=rebel([X,Z],'corre');e.st='guarda';e.t=30;e.lk=0;S.knock(at(X,Z),.25)},
+ passi(){const a=pl.yaw+R(-.8,.8),x=pl.x+Math.sin(a)*4,z=pl.z+Math.cos(a)*4;for(let i=0;i<6;i++)setTimeout(()=>{if(mode=='play')S.pat(at(x+i*.35,z))},i*170)},
+ musica(){const r=pick(ROOMS);for(let i=0;i<8;i++)tone(TUNE[i],.9,.07,'sine',null,at(r.x,r.z),i*.42)},
  scaffale(){if(rebels.length<N+(sav.d>1?2:0))leapShelf();else EV.corre()},
  valvola(){if(N<2||leak||dark||riot)return EV.porta();leak=65;say('Il forno va in pressione. Gira la valvola!',5);S.siren()}};
-function director(dt){evT-=dt;if(evT<0&&!insp){evT=riot?R(5,8):R(13,22);EV[pick(riot?['lancia','porta','lancia','lampada','nastro']:['lancia','porta','porta','lampada','nastro','corre','corre','scaffale','valvola'])]()}
+function director(dt){evT-=dt;if(evT<0&&wk()&&!riot){evT=R(13,24);EV[pick(insp?['passi','passi','musica','porta']:['guarda','guarda','guarda','passi','passi','musica','lancia','porta','lampada','corre',N>1?'valvola':'nastro'])]()}
+ else if(evT<0&&!insp){evT=riot?R(5,8):inc()?R(8,14):R(13,22);EV[pick(riot?['lancia','porta','lancia','lampada','nastro']:['lancia','porta','porta','lampada','nastro','corre','corre','scaffale','valvola'])]()}
  for(let i=rq.length;i--;)if((rq[i]-=dt)<0){rq.splice(i,1);if(rebels.length<(mobile?8:11))leapShelf(null,riot>0)}
- if(riot>0){riot-=dt;if((sirT-=dt)<0){sirT=1.4;S.siren()}if(riot<=0)endRiot()}else if(!fin){reb=Math.min(1,reb+dt/900);if(reb>=1&&!dark&&!insp&&phase!='belt')startRiot()}
+ if(riot>0){riot-=dt;if((sirT-=dt)<0){sirT=1.4;S.siren()}if(riot<=0)endRiot()}else if(!fin){reb=Math.min(1,reb+(wk()?0:dt/900));if(reb>=1&&!dark&&!insp&&phase!='belt')startRiot()}
  if(leak>0){leak-=dt;if(Math.random()<dt*14)parti.emit(16.4+R(-.5,.5),1.5,-6.4,3,.9,'#6b7476',-1,1.2,.6);if((leak*1.2|0)!=((leak+dt)*1.2|0))S.steam(at(16.4,-6.6));if(leak<=0){leak=0;shake=1;S.bang();S.bang();parti.emit(16.2,1.2,-1.5,90,5,'#ff8a30',5,1.5);reb=Math.min(1,reb+.25);if(!dark)blackout()}}}
-function swing(){if(mode!='play'||insp||pl.hid||scare>0||swT>0)return;if(wr<=0)return say('Chiave inglese rotta. Ne avrai una nuova alla prossima consegna.',3);swT=.38;S.whoosh();let h=false;for(const e of rebels){if(['off','fly','leap'].includes(e.st))continue;const b=inBeam(e.x,e.k=='striscia'?.4:.8,e.z);if(b.d<2.4&&b.c>.6&&los(pl.x,pl.z,e.x,e.z)){knock(e);h=true}}
+function swing(){if(mode!='play'||insp||pl.hid||scare>0||swT>0)return;if(wr<=0)return say('Chiave inglese rotta. Ne avrai una nuova alla prossima consegna.',3);swT=.38;S.whoosh();let h=false;for(const e of rebels){if(['off','fly','leap','guarda','run'].includes(e.st))continue;const b=inBeam(e.x,e.k=='striscia'?.4:.8,e.z);if(b.d<2.4&&b.c>.6&&los(pl.x,pl.z,e.x,e.z)){knock(e);h=true}}
  for(const o of props){const p=o.g.position,b=inBeam(p.x,p.y,p.z);if(b.d<2.2&&b.c>.6){o.on=true;o.vx=FW.x*6;o.vz=FW.z*6;o.vy=2.5}}
  if(bs.on&&bs.t<0&&Math.hypot(bs.x-pl.x,bs.z-pl.z)<2.6&&inBeam(bs.x,1.6,bs.z).c>.6){bs.t=3;wr=1;h=true;say('La Capofila vacilla. Scappa!',3)}
  if(h){wr--;S.crack();shake=.3;if(wr<=0)say('La chiave inglese si è spezzata.',3)}}
@@ -426,11 +451,12 @@ function physics(dt){for(const o of props){const p=o.g.position;const kick=(x,z,
   if(inS(nx,p.z)){o.vx*=-.5;nx=p.x}if(inS(nx,nz)){o.vz*=-.5;nz=p.z}p.x=cl(nx,-18.7,18.7);p.z=cl(nz,-16.7,6.7);o.c-=dt;
   if(p.y<o.q){p.y=o.q;if(o.vy<-1.2){if(o.c<0){o.c=.15;S.knock(at(p.x,p.z),Math.min(.6,-o.vy*.13))}o.vy*=-.42}else o.vy=0;const f=Math.exp(-dt*(o.k==1?5:.9));o.vx*=f;o.vz*=f;if(o.k==1&&!o.vy){o.g.rotation.x+=angD(o.g.rotation.x,Math.round(o.g.rotation.x/(pi/2))*pi/2)*dt*10;o.g.rotation.z*=1-dt*8}}
   V.set(o.vz,0,-o.vx);const sp=V.length();if(sp>.01&&(o.k!=1||p.y>o.q+.02))o.g.rotateOnWorldAxis(V.divideScalar(sp),sp*dt/o.q);if(sp<.06&&!o.vy&&p.y<=o.q)o.on=false}}
-function rebelsUp(dt){let nd=99;const sp=dif().sp*(1+reb*.1+N*.04),safe=insp||!riot&&!dark&&Math.hypot(pl.x-BX,pl.z-BZ)<3,cap=grace>0||safe?0:riot?9:Math.max(1,dif().cap+(N>2?1:0));let hun=rebels.filter(e=>e.st=='go').length;
+function rebelsUp(dt){let nd=99;const sp=dif().sp*(1+reb*.1+N*.04),safe=!inc()&&(insp||!riot&&!dark&&Math.hypot(pl.x-BX,pl.z-BZ)<3),cap=grace>0||safe?0:riot?9:wk()?(sav.d>1?2:1):Math.max(1,dif().cap+(N>2?1:0));let hun=rebels.filter(e=>e.st=='go').length;
  for(let i=rebels.length;i--;){const e=rebels[i],g=e.d.g;e.t-=dt;const d=Math.hypot(e.x-pl.x,e.z-pl.z);
   if(e.st=='leap'){const k=Math.min(1,(e.t=e.t+2*dt)/.75);e.x=e.x0+(e.x1-e.x0)*k;e.z=e.z0+(e.z1-e.z0)*k;e.y=e.y0*(1-k)+Math.sin(k*pi)*.7;g.scale.setScalar(.58+.42*k);e.d.arms.forEach(a=>a.rotation.x=-2.8);place(e);if(k>=1){e.y=0;e.st=riot?'go':'rest';e.t=R(6,12);S.knock(at(e.x,e.z),.7);parti.emit(e.x,.1,e.z,10,1.2,'#7a6c58',2,.7)}continue}
   if(e.st=='fly'){e.vy-=9.8*dt;e.y+=e.vy*dt;const a=e.x+e.vx*dt,b=e.z+e.vz*dt;if(!solids.some(s=>a>s[0]-.2&&a<s[2]+.2&&b>s[1]-.2&&b<s[3]+.2)&&!DO.some(q=>!q.open&&inD(q,a,b,.15))){e.x=a;e.z=b}else{e.vx*=-.3;e.vz*=-.3}g.rotation.x-=dt*11;place(e);if(e.y<=.12&&e.vy<0){S.knock(at(e.x,e.z),.8);fall(e,e.temp?14:R(20,30))}continue}
   if(e.st=='off'){e.seen=false;if(e.t<0){if(e.temp&&!riot){parti.emit(e.x,.3,e.z,14,.8,'#7a6c58',-.3,1.2);sc.remove(g);rebels.splice(i,1)}else if(d>2.5){e.st='rest';e.t=2;e.y=0;e.d.key.visible=true;g.rotation.set(0,e.ry,0)}else e.t=1}else if(e.t<1.5)e.d.head.rotation.y=Math.sin(e.t*40)*.3;continue}
+  if(e.st=='guarda'){e.ry=Math.atan2(pl.x-e.x,pl.z-e.z);g.rotation.set(0,e.ry,0);place(e);if(seen(e))e.lk+=dt;if(e.lk>.9||e.t<0||d<2){flick=.3;if(e.lk>.9)tone(740,.5,.05,'triangle',520,at(e.x,e.z));sc.remove(g);rebels.splice(i,1)}continue}
   if(e.st=='run'){go(e,FP,3.6,dt,1,0);anim(e,dt,3.6);place(e);if((e.pp=(e.pp||0)-dt)<0){e.pp=.16;S.pat(at(e.x,e.z))}if(e.t<0||e.t<4&&!seen(e)){sc.remove(g);rebels.splice(i,1)}continue}
   e.seen=seen(e);if(d<nd)nd=d;
   if(useDown&&cur&&cur.e==e){e.d.head.rotation.z=Math.sin(time*60)*.12;e.d.arms.forEach((a,i)=>a.rotation.x=Math.sin(time*30+i*2)*.8-1);place(e);continue} // la stai tenendo ferma
@@ -452,7 +478,7 @@ function rebelsUp(dt){let nd=99;const sp=dif().sp*(1+reb*.1+N*.04),safe=insp||!r
   if(torchOn&&dark&&e.seen&&d<5&&Math.random()<dt*.16){flick=.3;S.click()}}
  return nd}
 function blackout(){dark=true;S.power(false);say('È saltata la corrente. Il quadro è in Sala mostre.',5);if(N>1)startBoss()}
-function lightsOn(){dark=false;for(const r of ROOMS)r.broken=false;S.power(true);darkT=N==1?999:R(110,150);const w=bs.on;bossHome();say(w?'La luce torna. Alle tue spalle, il piedistallo è di nuovo occupato.':'La luce torna.',4)}
+function lightsOn(){dark=false;for(const r of ROOMS)r.broken=false;S.power(true);darkT=wk()?1e9:N==1&&!inc()?999:R(110,150)*(inc()?.6:1);const w=bs.on;bossHome();say(w?'La luce torna. Alle tue spalle, il piedistallo è di nuovo occupato.':'La luce torna.',4)}
 
 /* ---------- spavento ---------- */
 const sd=doll({dress:'#5e2430',hair:'#17120f',cr:1,glow:'#ffd9a0'});sd.tee=mesh(teethG,M.vc,sd.head);const sm=new T.Group();sm.add(sd.g);cam.add(sm);sm.visible=false;const sl=new T.PointLight(0xffb090,0,3);cam.add(sl);sl.position.set(.3,-.5,.1);let scB=false;
@@ -467,7 +493,7 @@ function acts(){const a=[],p=(x,y,z,t,f,h)=>a.push({x,y,z,t,f,h});
  if(dark&&!fin)p(3.2,1.5,-16.6,'Riattacca la corrente',lightsOn,1.6);
  NOTES.forEach((n,i)=>{if(n[0]<=N&&!sav.notes.includes(i))p(n[1],n[3],n[2],'Leggi la pagina',()=>{sav.notes.push(i);save();S.click();mode='note';unlock();$('nT').textContent=n[4];show('note')})});
  for(const h of HID)p(h[0],1.3,h[1],'Nasconditi',()=>{pl.hid=h;pl.back=[pl.x,pl.z];pl.x=h[0]+h[2]*.3;pl.z=h[1]+h[3]*.3;pl.yaw=Math.atan2(-h[2],-h[3]);pl.pitch=0;$('slits').hidden=false;S.click();if(bs.on&&bs.chase>3.2)bs.saw=true});
- for(const e of rebels){if(e.loot)p(e.x,.7,e.z,e.loot=='pila'?'Prendila':'Riprenditi il pezzo',()=>{if(e.loot=='pila'){bat=1;say('Torcia ricaricata.',2)}else regain(e);e.loot=null;fall(e,18);S.crack()});else if(e.seen&&(e.st=='go'||e.st=='rest')||e.st=='off'&&e.d.key.visible&&!e.temp){p(e.x,e.st=='off'?.25:e.k=='striscia'?.4:.7,e.z,'Sfila la chiave',()=>{fall(e,R(45,65));reb=Math.max(0,reb-.12);S.crack();e.d.key.visible=false;say('Si affloscia. La rivolta si calma un po\'.',3)},e.st=='off'?.5:.7);a[a.length-1].e=e}}
+ for(const e of rebels){if(e.loot)p(e.x,.7,e.z,e.loot=='pila'?'Prendila':'Riprenditi il pezzo',()=>{if(e.loot=='pila'){bat=1;say('Torcia ricaricata.',2)}else regain(e);e.loot=null;fall(e,18);S.crack()});else if(e.seen&&(e.st=='go'||e.st=='rest')||e.st=='off'&&e.d.key.visible&&!e.temp){p(e.x,e.st=='off'?.25:e.k=='striscia'?.4:.7,e.z,'Sfila la chiave',()=>{fall(e,R(45,65)*(inc()?.6:1));reb=Math.max(0,reb-.12);S.crack();e.d.key.visible=false;say('Si affloscia. La rivolta si calma un po\'.',3)},(e.st=='off'?.5:.7)*(inc()?1.7:1));a[a.length-1].e=e}}
  if(esc)p(esc.x,.5,esc.z,'Acchiappala',()=>{esc=null;S.crack();hand='bambola';phase='carry';setHand();say('Presa! Si dimena: portala nel forno.',4)});
  if(leak>0)p(16.4,1.35,-6.6,'Gira la valvola',()=>{leak=0;reb=Math.max(0,reb-.1);S.ok();say('Pressione a posto.',3)},1.8);
  for(const d of DO)if(!inD(d,pl.x,pl.z,.34))p(d.x,1.2,d.z,d.open?'Chiudi la porta':'Apri la porta',()=>{if(rebels.some(e=>e.st!='off'&&inD(d,e.x,e.z,.15))){S.bang(at(d.x,d.z));d.sh=1;return say('C\'è qualcosa in mezzo!',2)}setDoor(d,!d.open)});
@@ -490,8 +516,9 @@ $('tU').addEventListener('pointerdown',useOn);for(const k of['pointerup','pointe
 $('wK').addEventListener('pointerdown',()=>{winding=true;job.wind=0});for(const k of['pointerup','pointercancel'])addEventListener(k,windEnd);
 $('wK').addEventListener('keydown',e=>{if(e.code=='Space'&&!e.repeat){winding=true;job.wind=0}});$('wK').addEventListener('keyup',windEnd);
 const dfUI=()=>[...$('df').children].forEach((b,i)=>{b.classList.toggle('on',sav.d==i);b.setAttribute('aria-pressed',sav.d==i);b.onclick=()=>{sav.d=i;save();dfUI()}});dfUI();
+const mdUI=()=>{[...$('md').children].forEach((b,i)=>{b.classList.toggle('on',sav.m==i);b.setAttribute('aria-pressed',sav.m==i);b.onclick=()=>{sav.m=i;save();mdUI()}});$('mdT').textContent=sav.m==1?'Azione: le bambole ti danno la caccia dall\'inizio alla fine.':'Il gioco principale: lavora con attenzione. Sono i tuoi errori a svegliarle.'};mdUI();
 $('tF').onclick=togT;$('tH').addEventListener('pointerdown',swing);$('tR').onclick=()=>{run=!run;$('tR').classList.toggle('on',run)};
-function pause(){if(mode!='play')return;mode='pause';unlock();for(const k in keys)keys[k]=0;show('pause')}
+function pause(){if(mode!='play')return;mode='pause';unlock();for(const k in keys)keys[k]=0;$('pRg').innerHTML=rules.length?'<p>Regole di stanotte:</p><ul>'+rules.map(q=>'<li>'+q.t+'</li>').join('')+'</ul>':'';show('pause')}
 const closeNote=()=>{mode='play';show();lock();if(sav.notes.length>5)say('Hai tutte e sei le pagine. Il piedistallo può essere occupato.',5)};
 $('nX').onclick=closeNote;$('bP').onclick=pause;$('pR').onclick=()=>{mode='play';show();lock()};$('pQ').onclick=toTitle;$('iT').onclick=takeDoll;$('iB').onclick=closeInsp;
 document.addEventListener('visibilitychange',()=>{if(document.hidden){pause();ac&&ac.suspend()}else ac&&ac.resume()});
@@ -513,7 +540,7 @@ function step(dt){time+=dt;
  const v=(rn?4.7:3.1)*(sav.up.includes('scarpe')?1.15:1)*dt,s=Math.sin(pl.yaw),c=Math.cos(pl.yaw),free=(x,z)=>!solids.some(q=>x>q[0]-.3&&x<q[2]+.3&&z>q[1]-.3&&z<q[3]+.3)&&!DO.some(d=>!d.open&&inD(d,x,z,.28)),nx=pl.x+(mx*c+mz*s)*v,nz=pl.z+(-mx*s+mz*c)*v;
  if(l>.05){if(free(nx,pl.z))pl.x=nx;if(free(pl.x,nz))pl.z=nz;const o=pl.bob;pl.bob+=dt*(rn?11:7.5)*Math.min(1,l);if((o/pi|0)!=(pl.bob/pi|0))S.step(rn)}
  /* camera */
- if(insp){V.set(BX,1.42,BZ-1.08);cam.position.lerp(V,Math.min(1,dt*8));pl.yaw+=angD(pl.yaw,pi)*Math.min(1,dt*8);pl.pitch+=(-.1-pl.pitch)*Math.min(1,dt*8);cam.rotation.set(pl.pitch,pl.yaw,0)}
+ if(insp){V.set(BX,1.42,BZ-(sav.up.includes('lente')?.84:1.08));cam.position.lerp(V,Math.min(1,dt*8));pl.yaw+=angD(pl.yaw,pi)*Math.min(1,dt*8);pl.pitch+=(-.1-pl.pitch)*Math.min(1,dt*8);cam.rotation.set(pl.pitch,pl.yaw,0)}
  else{cam.position.set(pl.x,1.62+Math.sin(pl.bob*2)*.03,pl.z);cam.rotation.set(pl.pitch,pl.yaw,Math.sin(pl.bob)*(rn?.012:.005)-mx*.012)}
  shake=Math.max(0,shake-dt*1.3);cam.rotation.x+=Math.sin(time*61)*shake*.03;cam.rotation.z+=Math.sin(time*47)*shake*.035;const wf=fov0+(rn?8:0);if(Math.abs(cam.fov-wf)>.05){cam.fov+=(wf-cam.fov)*Math.min(1,dt*7);cam.updateProjectionMatrix()}
  lyaw+=angD(lyaw,pl.yaw)*Math.min(1,dt*11);torch.target.position.set(cl(5*angD(lyaw,pl.yaw),-1.8,1.8)+Math.sin(pl.bob)*.12,Math.sin(pl.bob*2)*.08,-5);
@@ -526,6 +553,8 @@ function step(dt){time+=dt;
  if(!dark&&!insp&&phase!='wait'&&!riot){darkT-=dt;if(darkT<0)blackout()}
  /* lavoro */
  director(dt);physics(dt);
+ if(wk()&&!fin&&!riot&&!dark&&['need','insp','carry','fuga'].includes(phase)){job.tm-=dt;if(job.tm<0&&!job.late){job.late=1;S.bad();say('In ritardo: la paga si dimezza.',3)}}
+ if(wk()&&phase=='carry'&&!job.bro){if(job.sp=='buio'&&torchOn){job.bro=1;torchOn=false;S.giggle();shake=.5;reb=Math.min(1,reb+.12);say('La luce l\'ha spaventata: paga dimezzata.',4)}if(job.sp=='fragile'&&pl.rn){job.bro=1;S.crack();say('Si è crepata correndo: paga dimezzata.',4)}}
  if(phase=='wait'&&!riot&&(job.w-=dt)<0){makeBench();phase='belt';S.bell()}
  if(phase=='belt'){const p=bd.g.position;p.x=Math.min(BX,p.x+dt*2.6);p.y=p.x>-1?.965:.86;if(p.x>=BX&&job.kd=='fuga'){phase='fuga';esc={k:'corre',d:bd,x:BX,z:3.3,ry:pi,ph:0,st:'run'};bd.g.rotation.order='YXZ';S.giggle(at(BX,3));shake=.3;say('È scesa dal banco! Prendila!',4)}
   else if(p.x>=BX){phase=fin?'insp':'need';if(N==1&&!idx)say(`Manca un pezzo, ${PARTS[job.part][0]}: ${PARTS[job.part][3]}. Premi ${mobile?'Torcia':'F'} per la torcia.`,7)}}
@@ -533,13 +562,14 @@ function step(dt){time+=dt;
  if(hand=='bambola'&&job.kd&&bd){bd.g.rotation.z=.15+Math.sin(time*17)*.13;bd.arms.forEach((a,i)=>a.rotation.x=Math.sin(time*19+i*2)*1.3);bd.legs.forEach((a,i)=>a.rotation.x=Math.sin(time*21+i*3)*.9)}
  if(insp&&winding&&!job.tC){const o=job.wind;job.wind=Math.min(1,job.wind+dt/1.7);if((o*14|0)!=(job.wind*14|0))S.click();if(job.wind>=1)windEnd()}if(insp)$('wb').children[1].style.left=job.wind*100+'%';
  if(insp&&bd&&job.kd=='finta'&&insp.t>job.ft){if(!insp.sh){insp.sh=1;S.giggle();say('Trema! Premi Torna!',3)}bd.g.position.x=BX+Math.sin(time*70)*.012;bd.head.rotation.z=Math.sin(time*53)*.25;if(insp.t>job.ft+2.6){pounce(true);return}}
- if(insp&&bd){insp.t+=dt;bd.g.rotation.y=pi+insp.r;bd.g.rotation.x=insp.rx;const a=job.an,w=angD(0,insp.r),k=insp.t;
-  if(a=='sguardo')bd.eyes.forEach(e=>{e.rotation.y=cl(-w,-.65,.65);e.rotation.x=.05});
-  if(a=='battito'){const q=k%2.6;bd.eyes.forEach(e=>e.scale.y=q>2.42?.06:1)}
-  if(a=='respiro'){const q=1+Math.sin(k*2.3)*.045;bd.body.scale.set(q,1+Math.sin(k*2.3)*.012,q)}
-  if(a=='testa'&&k>1.5)bd.head.rotation.y+=(cl(-w,-1.9,1.9)-bd.head.rotation.y)*dt*.8;
-  if(a=='lacrime'){const q=cl((k-2)/3,.01,1);bd.tear.scale.y=q;bd.tear.position.y=.135*(1-q)}
-  if(a=='sorriso'&&Math.abs(w)>1.7)bd.tee.visible=true;
+ if(insp&&bd){insp.t+=dt;bd.g.rotation.y=pi+insp.r;bd.g.rotation.x=insp.rx;const a=job.an,w=angD(0,insp.r),k=insp.t,A=wk()?[1.25,1,.45][sav.d]:1;
+  if(a=='sguardo')bd.eyes.forEach(e=>{e.rotation.y+=(cl(-w,-.65*A,.65*A)-e.rotation.y)*Math.min(1,dt*(A<1?2:9));e.rotation.x=.05});
+  if(a=='battito'){const P=A<1?6:2.6,q=k%P;bd.eyes.forEach(e=>e.scale.y=q>P-(A<1?.11:.18)?.06:1)}
+  if(a=='respiro'){const q=1+Math.sin(k*2.3)*.045*A;bd.body.scale.set(q,1+Math.sin(k*2.3)*.012*A,q)}
+  if(a=='testa'&&k>1.5)bd.head.rotation.y+=(cl(-w,-1.9*A,1.9*A)-bd.head.rotation.y)*dt*.8*A;
+  if(a=='lacrime'){const q=cl((k-(A<1?7:2))/3,.01,A<1?.4:1);bd.tear.scale.y=q;bd.tear.position.y=.135*(1-q)}
+  if(a=='sorriso'&&Math.abs(w)>(A<1?2.5:1.7))bd.tee.visible=true;else if(a=='sorriso'&&A<1&&Math.abs(w)<.9)bd.tee.visible=false;
+  if(a=='carillon')bd.key.rotation.z=k*(A<1?.35:1.1);
   if(fin)bd.eyes.forEach(e=>e.rotation.y=cl(-w,-.65,.65))}
  /* ribelli */
  const pc=cell(pl.x,pl.z);if(pc!=fpc){fpc=pc;flow(FP,pl.x,pl.z)}let nd=99;
@@ -558,7 +588,8 @@ function step(dt){time+=dt;
  hudUp(dt)}
 function target(){if(riot)return null;if(leak>0)return[16.4,1.35,-6.6];if(esc)return[esc.x,.6,esc.z];if(dark&&!fin)return[3.2,1.5,-16.6];if(phase=='need')return hand==job.part?[BX,1.3,BZ]:[PARTS[job.part][1],1.1,PARTS[job.part][2]];if(phase=='insp')return[BX,1.3,BZ];return null}
 function hudUp(dt){if((msgT-=dt)<0)$('msg').style.opacity=0;const r=roomAt(pl.x,pl.z).n;$('oN').textContent=`Notte ${N}, ${r}`;
- $('oT').textContent=riot>0?'Resisti alla rivolta: '+Math.ceil(riot)+' s':leak>0?'Sala forno: gira la valvola, '+Math.ceil(leak)+' s':esc?'Acchiappa la bambola in fuga':dark&&!fin?'Riattacca la corrente in Sala mostre':phase=='need'?(hand==job.part?'Monta '+PARTS[job.part][0]+' al banco':`Prendi ${PARTS[job.part][0]}: ${PARTS[job.part][3]}`):phase=='insp'?'Controlla la bambola al banco':phase=='carry'?(fin?'Decidi dove va la tua bambola':'Portala in Spedizione o nel forno'):'Aspetta la prossima bambola';
+ $('oT').textContent=riot>0?'Resisti alla rivolta: '+Math.ceil(riot)+' s':leak>0?'Sala forno: gira la valvola, '+Math.ceil(leak)+' s':esc?'Acchiappa la bambola in fuga':dark&&!fin?'Riattacca la corrente in Sala mostre':phase=='need'?(hand==job.part?'Monta '+PARTS[job.part][0]+' al banco':`Prendi ${PARTS[job.part][0]}: ${PARTS[job.part][3]}`):phase=='insp'?'Controlla la bambola al banco':phase=='carry'?(fin?'Decidi dove va la tua bambola':'Portala in Spedizione o nel forno'+(job.sp=='fragile'?' (non correre)':job.sp=='buio'?' (torcia spenta)':'')):'Aspetta la prossima bambola';
+ if(wk()&&job&&job.tm<1e8&&!riot&&!dark&&!leak&&['need','insp','carry','fuga'].includes(phase))$('oT').textContent+=job.late?', in ritardo':', '+Math.ceil(job.tm)+' s';
  $('sN').textContent=`Bambole ${done}/${quota}, nervi ${nerv}`;$('bR').style.width=(riot>0?100:reb*100)+'%';$('bB').style.width=bat*100+'%';$('hurt').style.opacity=Math.max(+$('hurt').style.opacity-dt*.6,nerv<2?.45:0);
  const t=!insp&&!pl.hid&&target(),m=$('mark');if(t){V.set(...t).project(cam);if(V.z<1&&Math.abs(V.x)<.95&&Math.abs(V.y)<.95){m.hidden=false;m.style.transform=`translate(${(V.x+1)/2*innerWidth}px,${(1-V.y)/2*innerHeight}px) translate(-50%,-50%)`;m.textContent='◆ '+Math.round(Math.hypot(t[0]-pl.x,t[2]-pl.z))+' m'}else m.hidden=true}else m.hidden=true}
 function world(dt,t){/* luci e scena */
@@ -580,7 +611,7 @@ function tick(dt,t){if(mode=='pause'||mode=='note'||mode=='card')return ren.rend
  else{step(dt);if(++hc%3==0&&roomAt(pl.x,pl.z).i==1)shelfHeads(pl.x,0,pl.z,dark||riot?1:.4+.2*N,riot?1:Math.max(0,reb-.35))}
  world(dt,t);ren.render(sc,cam)}
 shelfHeads(0,0,0,0);toTitle();if(!/[#]test/.test(location.hash))requestAnimationFrame(frame);
-if(location.hash=='#test')window.__fab={bow,windEnd,wind(v){winding=true;job.wind=v},tick,pl,EV,DO,props,swing,startRiot,leapShelf,get s(){return{reb,riot,leak,esc,wr,mode,phase,job,hand,done,dark,fin,nerv,rebels,bs,insp,scare,cur}},startNight,openInsp,takeDoll,deposit,blackout,lightsOn,rebel,jump,use(){useOn();useOff()},set(k,v){if(k=='torch')torchOn=v;if(k=='an')job.an=v;if(k=='fin')fin=v},blk,cell,FP,flow,PARTS,NOTES,HID,SPAWN,near,sav,info:ren.info};
+if(location.hash=='#test')window.__fab={dest,get rules(){return rules},set rules(v){rules=v},RG,CORVI,get err(){return err},bow,windEnd,wind(v){winding=true;job.wind=v},tick,pl,EV,DO,props,swing,startRiot,leapShelf,get s(){return{reb,riot,leak,esc,wr,mode,phase,job,hand,done,dark,fin,nerv,rebels,bs,insp,scare,cur}},startNight,openInsp,takeDoll,deposit,blackout,lightsOn,rebel,jump,use(){useOn();useOff()},set(k,v){if(k=='torch')torchOn=v;if(k=='an')job.an=v;if(k=='fin')fin=v},blk,cell,FP,flow,PARTS,NOTES,HID,SPAWN,near,sav,info:ren.info};
 }
 </script>
 <script>

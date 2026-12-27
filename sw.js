@@ -1,5 +1,5 @@
 // Cambia questo numero ogni volta che aggiorni un file del gioco.
-const VERSIONE = 'belmora-3';
+const VERSIONE = 'belmora-5';
 const FILE = [
   './', './index.html', './manifest.webmanifest', './three.min.js',
   './limelight-latin-400-normal.woff2',
