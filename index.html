@@ -8,16 +8,16 @@
 <meta name="description" content="Gioco horror 3D: tre notti di prova in una fabbrica di bambole.">
 <meta name="theme-color" content="#0c1817">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Belmora">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <style>
-@font-face{font-family:Limelight;src:url(fonts/limelight-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Alegreya Sans";font-weight:400;src:url(fonts/alegreya-sans-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Alegreya Sans";font-weight:700;src:url(fonts/alegreya-sans-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Limelight;src:url(limelight-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";font-weight:400;src:url(alegreya-sans-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";font-weight:700;src:url(alegreya-sans-latin-700-normal.woff2) format("woff2");font-display:swap}
 </style>
 <style>
 :root{color-scheme:dark;--porc:#f3e6da;--rosa:#d8606b;--notte:#0c1817;--verde:#8fc9a4}
@@ -96,7 +96,7 @@ label{display:flex;gap:12px;align-items:center;min-height:44px}input[type=range]
  <label for="oJ"><input type="checkbox" id="oJ"> Spaventi attenuati</label>
  <p>PC: WASD per muoverti, mouse per guardare, Maiusc corri, E usa, F torcia, clic o Q colpisci, P pausa.<br>Telefono: levetta a sinistra, trascina a destra per guardare.</p>
  <div class="row"><button id="pR">Riprendi</button><button id="pQ" class="sec">Esci al titolo</button></div></div></div>
-<script src="lib/three.min.js"></script>
+<script src="three.min.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i), T=window.THREE;

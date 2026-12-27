@@ -1,12 +1,12 @@
 // Cambia questo numero ogni volta che aggiorni un file del gioco.
-const VERSIONE = 'belmora-1';
+const VERSIONE = 'belmora-2';
 const FILE = [
-  './', './index.html', './manifest.webmanifest', './lib/three.min.js',
-  './fonts/limelight-latin-400-normal.woff2',
-  './fonts/alegreya-sans-latin-400-normal.woff2',
-  './fonts/alegreya-sans-latin-700-normal.woff2',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
-  './icons/apple-touch-icon.png', './icons/favicon-32.png'
+  './', './index.html', './manifest.webmanifest', './three.min.js',
+  './limelight-latin-400-normal.woff2',
+  './alegreya-sans-latin-400-normal.woff2',
+  './alegreya-sans-latin-700-normal.woff2',
+  './icon-192.png', './icon-512.png', './icon-maskable-512.png',
+  './apple-touch-icon.png', './favicon-32.png'
 ];
 
 self.addEventListener('install', e => {

@@ -7,7 +7,7 @@ Si gioca nel browser, si installa come app e funziona anche offline.
 ## Metterlo online con GitHub Pages
 
 1. Crea un repository **pubblico** su GitHub, per esempio `fabbrica-belmora`.
-2. **Add file → Upload files**: trascina tutto il *contenuto* di questa cartella, comprese `icons`, `lib` e `fonts`. `index.html` deve stare nella pagina principale del repository. Poi **Commit changes**.
+2. **Add file → Upload files**: trascina tutto il *contenuto* di questa cartella. `index.html` deve stare nella pagina principale del repository. Poi **Commit changes**.
 3. **Settings → Pages**: in *Source* scegli **Deploy from a branch**, poi `main` e `/ (root)`. **Save**.
 4. Dopo uno o due minuti il gioco è su `https://TUO-NOME.github.io/fabbrica-belmora/`.
 
@@ -33,8 +33,8 @@ L'installazione funziona solo dal link online, non aprendo `index.html` con un d
 
 ## Aggiornare il gioco
 
-Carica i file nuovi e cambia `VERSIONE` in `sw.js` (`belmora-1` → `belmora-2`), così chi l'ha installato riceve la versione nuova.
+Carica i file nuovi e cambia `VERSIONE` in `sw.js` (`belmora-2` → `belmora-3`), così chi l'ha installato riceve la versione nuova.
 
 ## Componenti di terzi
 
-three.js r128 (MIT), font Limelight e Alegreya Sans (SIL Open Font License). Le licenze sono in `lib` e `fonts`.
+three.js r128 (MIT), font Limelight e Alegreya Sans (SIL Open Font License). Le licenze sono nei file `LICENSE-*.txt`.
